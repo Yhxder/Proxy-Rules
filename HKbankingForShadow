@@ -1,0 +1,34 @@
+# > 香港银行 (HK Banks)
+
+# 汇丰香港 (HSBC HK)
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN-KEYWORD,hsbc
+
+# 中银香港 (BOCHK)
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-KEYWORD,bochk
+
+# ZA Bank (众安银行)
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zavirtualbank.com
+DOMAIN-KEYWORD,zavirtualbank
+
+# 天星银行 (Airstar Bank)
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-KEYWORD,airstarbank
+
+# WeLab Bank (汇立银行)
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,welab.com
+DOMAIN-KEYWORD,welab
+
+# 信银国际 (CNCBI)
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,cncbi.com
+DOMAIN-KEYWORD,cncbi
+
+# 建行亚洲 (CCB Asia)
+DOMAIN,asia.ccb.com
+DOMAIN-SUFFIX,asia.ccb.com
+DOMAIN-KEYWORD,ccbasia
