@@ -1,24 +1,62 @@
-# > 香港银行 (HK Banks) - 策略组分流
+# > 香港银行 (HK Banks) - Surge Rule Set
 
-# 汇丰香港 (HSBC HK)
+# ==================================================
+# HSBC Hong Kong / 汇丰香港
+# ==================================================
+
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.com
 DOMAIN-KEYWORD,hsbc
 
-# 中银香港 (BOCHK)
+
+# ==================================================
+# Bank of China (Hong Kong) / 中银香港
+# ==================================================
+
 DOMAIN-SUFFIX,bochk.com
 DOMAIN-KEYWORD,bochk
 
-# ZA Bank (众安银行)
+
+# ==================================================
+# ZA Bank / 众安银行
+# ==================================================
+
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zavirtualbank.com
-DOMAIN-KEYWORD,za
+DOMAIN-KEYWORD,zavirtualbank
 
-# 天星银行 (Airstar Bank)
+
+# ==================================================
+# Airstar Bank / 天星银行
+# ==================================================
+
 DOMAIN-SUFFIX,airstarbank.com
-DOMAIN-KEYWORD,airstar
+DOMAIN-KEYWORD,airstarbank
 
-# WeLab Bank (汇立银行)
+
+# ==================================================
+# WeLab Bank / 汇立银行
+# ==================================================
+
 DOMAIN-SUFFIX,welab.bank
 DOMAIN-SUFFIX,welab.com
 DOMAIN-KEYWORD,welab
+
+
+# ==================================================
+# China CITIC Bank International / 信银国际
+# ==================================================
+
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,cncbi.com
+DOMAIN-KEYWORD,cncbi
+DOMAIN-KEYWORD,cncbinternational
+
+
+# ==================================================
+# China Construction Bank (Asia) / 建行亚洲
+# ==================================================
+
+DOMAIN,asia.ccb.com
+DOMAIN-SUFFIX,asia.ccb.com
+DOMAIN-KEYWORD,ccbasia
