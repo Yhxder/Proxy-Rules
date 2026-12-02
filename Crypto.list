@@ -1,5 +1,4 @@
-#binance
-HOST-SUFFIX,appsflayer.com
+# === Binance (币安) ===
 HOST-SUFFIX,binance.cc
 HOST-SUFFIX,binance.charity
 HOST-SUFFIX,binance.cloud
@@ -32,12 +31,67 @@ HOST-SUFFIX,bnbstatic.com
 HOST-SUFFIX,bnbzh.ac
 HOST-SUFFIX,bntrace.com
 HOST-SUFFIX,saasexch.com
+HOST-SUFFIX,saasexch.cc
+HOST-SUFFIX,saasexch.co
+HOST-SUFFIX,saasexch.io
 
-#OKX
+# === OKX (欧易) ===
 HOST-SUFFIX,okx.com
+HOST-SUFFIX,okx.com.hk
+HOST-SUFFIX,okex.com
+HOST-SUFFIX,oklink.com
+HOST-SUFFIX,okcoin.com
 HOST-KEYWORD,okx
 
-#huobi
+# === Bybit ===
+HOST-SUFFIX,bybit.com
+HOST-SUFFIX,bybitglobal.com
+HOST-SUFFIX,bybit.biz
+HOST-SUFFIX,bybit-global.com
+HOST-SUFFIX,bytick.com
+HOST-SUFFIX,byabcde.com
+HOST-KEYWORD,bybit
+
+# === Bitget ===
+HOST-SUFFIX,bitget.com
+HOST-SUFFIX,bitgetapi.com
+HOST-SUFFIX,bitgetapp.com
+HOST-SUFFIX,bitgetimg.com
+HOST-SUFFIX,bgstatic.com
+HOST-KEYWORD,bitget
+
+# === Gate.io (芝麻开门) ===
+HOST-SUFFIX,gate.io
+HOST-SUFFIX,gateio.ws
+HOST-SUFFIX,gateio.live
+HOST-SUFFIX,gateio.services
+HOST-SUFFIX,gateimg.com
+HOST-SUFFIX,gatedata.org
+HOST-SUFFIX,gtimg.io
+
+# === HTX / Huobi (火币) ===
 HOST-SUFFIX,huobi.com
+HOST-SUFFIX,huobi.me
+HOST-SUFFIX,huobi.pro
+HOST-SUFFIX,htx.com
+HOST-SUFFIX,hbfile.net
 HOST-KEYWORD,huobi
+
+# === Kraken ===
+HOST-SUFFIX,kraken.com
+HOST-SUFFIX,kraken.io
+HOST-SUFFIX,cryptowat.ch
+
+# === 其他主流所 (Coinbase / KuCoin / MEXC / Bitfinex) ===
+HOST-SUFFIX,coinbase.com
+HOST-SUFFIX,coinbasecloud.net
+HOST-SUFFIX,kucoin.com
+HOST-SUFFIX,kucoin.plus
+HOST-SUFFIX,mexc.com
+HOST-SUFFIX,bitfinex.com
+
+# === 常用行情与链上数据 (防止 K 线/图表白屏) ===
+HOST-SUFFIX,tradingview.com
+HOST-SUFFIX,coingecko.com
+HOST-SUFFIX,coinmarketcap.com
 
