@@ -77,11 +77,6 @@ HOST-SUFFIX,htx.com
 HOST-SUFFIX,hbfile.net
 HOST-KEYWORD,huobi
 
-# === Kraken ===
-HOST-SUFFIX,kraken.com
-HOST-SUFFIX,kraken.io
-HOST-SUFFIX,cryptowat.ch
-
 # === 其他主流所 (Coinbase / KuCoin / MEXC / Bitfinex) ===
 HOST-SUFFIX,coinbase.com
 HOST-SUFFIX,coinbasecloud.net
